@@ -1,23 +1,18 @@
 🕘️更新时间,#genre#
-2026-11-30 02:49:34,http://173.208.234.146/live/cctv2.m3u8
+2026-11-30 11:24:06,http://173.208.234.146/live/cctv2.m3u8
 
 📺央视频道,#genre#
 CCTV-2,http://173.208.234.146/live/cctv2.m3u8
 CCTV-5,http://173.208.234.146/live/cctv5.m3u8
-CCTV-5,http://110.72.84.44:808/hls/38/index.m3u8
-CCTV-6,http://124.228.160.3:9901/tsfile/live/0006_1.m3u8?key=txiptv&playlive=1&authid=0
-CCTV-8,http://107.150.60.122/live/cctv8k.m3u8
 CCTV-8,http://107.150.52.50:82/live/cctv8k.m3u8
-CCTV-9,https://v4-e6b1c5baf4e240fe63adbf68dda23435.livehwc4.com/play.kankanlive.com/live/1698423397390920.m3u8?sub_m3u8=true&edge_slice=true&user_session_id=a8fa9358e2e17ee66d5c6e2314e388d4
+CCTV-8,http://107.150.60.122/live/cctv8k.m3u8
 CCTV-10,https://cdn4.skygo.mn/live/disk1/CCTV-10/HLSv3-FTA/CCTV-10.m3u8
-CCTV-13,http://218.13.139.26:9901/tsfile/live/0013_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV-17,http://173.208.234.146/live/cctv17.m3u8
 CETV-1,https://h5cul1yar48um3t.wcetv.com/hls/wcetv318.m3u8
 CETV-1,http://1.192.243.163:8188/rtp/239.16.20.78:10780
 CETV-1,http://124.112.240.242:4022/rtp/238.1.78.158:7136
 CETV-1,http://111.196.129.22:20000/rtp/239.3.1.57:8152
 CETV-1,http://39.77.94.101:4002/rtp/239.253.254.110:8000
-CETV-4,http://111.196.129.22:20000/rtp/239.3.1.56:4120
 CETV-4,http://39.77.94.101:4002/rtp/239.253.254.116:8000
 CETV-4,http://39.77.158.179:4002/rtp/239.253.254.116:8000
 CETV-4,http://39.77.24.223:4002/rtp/239.253.254.116:8000
@@ -29,52 +24,35 @@ CETV-4,http://39.77.24.223:4002/rtp/239.253.254.116:8000
 央视台球,http://204.12.221.218:8181/3m1080p/ystq.m3u8
 风云音乐,http://60.4.28.14:8077/rtp/239.253.93.253:6431
 风云音乐,http://124.112.189.52:4022/rtp/238.1.79.64:4648
-第一剧场,http://204.12.221.218:8181/3m1080p/dyjc.m3u8
-第一剧场,http://192.151.150.154/live/dyjc.m3u8
 第一剧场,http://198.204.228.26/live/dyjc.m3u8
+第一剧场,http://192.151.150.154/live/dyjc.m3u8
 第一剧场,http://60.4.28.14:8077/rtp/239.253.93.138:6428
+第一剧场,http://204.12.221.218:8181/3m1080p/dyjc.m3u8
 第一剧场,http://124.112.189.52:4022/rtp/238.1.79.63:4640
 风云剧场,http://60.4.28.14:8077/rtp/239.253.93.251:6429
 风云剧场,http://124.112.189.52:4022/rtp/238.1.79.62:4632
 女性时尚,http://107.150.60.122/live/nxss.m3u8
 高尔夫网球,http://caonima.898757.xyz/l/MKxwV7DSCYzkvDt7AH8HRF5DGeB44UrSdybIA_cTmSLaj7L_NG9gv4ZpfqORctOX/play
-电视指南,http://124.112.240.242:4022/rtp/238.1.79.53:4560
-兵器科技,http://198.204.228.26/live/gfjs.m3u8
 兵器科技,http://107.150.60.122/live/gfjs.m3u8
+兵器科技,http://198.204.228.26/live/gfjs.m3u8
 
 📡卫视频道,#genre#
 广东卫视,http://204.12.221.218:8181/3m1080p/gdwshd.m3u8
 浙江卫视,http://74.91.26.218:82/live/zjwshd.m3u8
 湖南卫视,http://satellitepull.cnr.cn/live/wx32hunws/playlist.m3u8
 北京卫视,http://satellitepull.cnr.cn/live/wxbtv/playlist.m3u8
-北京卫视,http://110.72.84.47:808/hls/137/index.m3u8
-黑龙江卫视,http://60.220.167.61:9003/hls/40/index.m3u8
-安徽卫视,http://60.220.167.61:9003/hls/19/index.m3u8
 东方卫视,http://74.91.26.218:82/live/dfwshd.m3u8
 东南卫视,http://192.151.150.154/live/dnwshd.m3u8
-东南卫视,http://60.220.167.61:9003/hls/33/index.m3u8
 甘肃卫视,http://198.204.228.26/live/gswshd.m3u8
 广西卫视,http://192.151.150.154/live/gxwshd.m3u8
 广西卫视,http://joyznm.i234.me:20000/rtp/239.3.1.39:8300
 贵州卫视,http://sagrad.org:8181/3m1080p/gzws.m3u8
-贵州卫视,http://60.220.167.61:9003/hls/30/index.m3u8
-河北卫视,http://60.220.167.61:9003/hls/31/index.m3u8
 江苏卫视,http://74.91.26.218:82/live/jswshd.m3u8
 江西卫视,http://sagrad.org:8181/3m1080p/jxws.m3u8
 辽宁卫视,http://sagrad.org:8181/3m1080p/lnws.m3u8
-辽宁卫视,http://115.57.90.137:85/tsfile/live/0121_1.m3u8?key=txiptv&playlive=1&authid=0
-辽宁卫视,http://61.143.43.2:9901/tsfile/live/0121_1.m3u8?key=txiptv&playlive=1&authid=0
-内蒙古卫视,http://61.143.43.2:9901/tsfile/live/0109_1.m3u8?key=txiptv&playlive=1&authid=0
-内蒙古卫视,http://124.112.189.52:4022/rtp/238.1.78.103:6696
-青海卫视,http://60.220.167.61:9003/hls/22/index.m3u8
-山东卫视,http://101.66.194.79:9901/tsfile/live/0131_1.m3u8?key=txiptv&playlive=0&authid=0
 四川卫视,https://live.264788.xyz/channel/sichuanweishi4k?streamid=401bf692a1a8b91298f26077d53316d6&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
-四川卫视,http://218.13.139.26:9901/tsfile/live/0123_1.m3u8?key=txiptv&playlive=1&authid=0
-天津卫视,http://49.66.187.254:60001/tsfile/live/0135_1.m3u8?key=txiptv&playlive=1&authid=0
-天津卫视,http://60.220.167.61:9003/hls/21/index.m3u8
 西藏卫视,http://38.75.136.137:98/gslb/dsdqpub/xzws.m3u8?auth=testpub
 新疆卫视,http://218.84.12.186:8001/hls/main/playlist.m3u8?zxinjd;http://218.84.12.186:8001/hls/main/playlist.m3u8zxinjd
-新疆卫视,http://60.220.167.61:9003/hls/23/index.m3u8
 
 ☘️广东频道,#genre#
 广东珠江,http://173.208.234.146/live/gdzj.m3u8
@@ -86,21 +64,17 @@ CETV-4,http://39.77.24.223:4002/rtp/239.253.254.116:8000
 
 ☘️浙江频道,#genre#
 之江纪录,https://ali-m-l.cztv.com/channels/lantian/channel012/1080p.m3u8
-湖州新闻综合,http://hzcm-live.media.hugd.com/3f5fa7d64c7c46a38c6bd8ad35e836cc/65128273761b4731ae53729ea6dcf932.m3u8?auth_key=2277598215-9d21c15111244bea8d298c361d31a72e-0-d031198f58d44b0e91ba2e3f3b188865&amp;fbl=
 湖州新闻综合,https://hzcm-live.media.hugd.com/3f5fa7d64c7c46a38c6bd8ad35e836cc/65128273761b4731ae53729ea6dcf932.m3u8?auth_key=2277598215-9d21c15111244bea8d298c361d31a72e-0-d031198f58d44b0e91ba2e3f3b188865
-湖州文化娱乐,http://hzcm-live.media.hugd.com/613c47f0ab0d4eaa98b21378d0db6ded/0051d31c9dd543a7825eea4e49675b2a.m3u8?auth_key=2277598059-0a5ebfa1c0dc4671b42a60810fc37039-0-fa625b7d1feab612062453c12e3c8887&fbl=
 湖州文化娱乐,https://hzcm-live.media.hugd.com/613c47f0ab0d4eaa98b21378d0db6ded/0051d31c9dd543a7825eea4e49675b2a.m3u8?auth_key=2277598059-0a5ebfa1c0dc4671b42a60810fc37039-0-fa625b7d1feab612062453c12e3c8887
 象山综合,http://play-sh13.quklive.com/live/1702360350551252.m3u8?auth_key=2037107484-800189c57a5a44d3b823b60cf84f6756-0-a6f6828a62d5c167cff5e68735fa0d39
 衢江新闻综合,http://play-sh13.quklive.com/live/1700720505174325.m3u8?auth_key=2027466026-7724b0f948044faa9f0b8d0ecfc275fc-0-dfc23fb7449b475a18a52dc4b796516e
 湖州公共民生,http://hzcm-live.media.hugd.com/1e6b554b9ab74513958c0e1ffe664d22/9acaa7634309494cb29a85eb12136607.m3u8?auth_key=2272900830-9a2389b8bf4e49d580d4ad807423d326-0-ea78a5c7a678c436263582d368f5009e
 海宁新闻综合,http://p2hs.vzan.com/slowlive/317913155078575177/live.m3u8
-海宁新闻综合,https://p2hs.vzan.com/slowlive/317913155078575177/live.m3u8?zbid=293304&tpid=1708007815
-武义新闻综合,http://play-sh13.quklive.com/live/1707437639053211.m3u8?auth_key=2039926222-0c20643324d74ab6bca329f2864d9615-0-ad7dc9def9f83b2cc7693a23f6d91251
 
 ☘️北京频道,#genre#
 北京卡酷少儿,http://107.150.60.122/live/btvkk.m3u8
-北京新闻,https://satellitepull.cnr.cn/live/wxbjxwgb/playlist.m3u8
 北京新闻,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=btv9
+北京新闻,https://satellitepull.cnr.cn/live/wxbjxwgb/playlist.m3u8
 北京科教,http://player.cntv.cn/standard/live_HLSDRM20180606.swf?ChannelID=btv3&P2PChannelID=pd://cctv_p2p_hdbtv3
 北京财经,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=btv5
 北京青年,http://player.cntv.cn/standard/live_HLSDRM20180919.swf?v=180.171.5.8.9.6.3.9&ChannelID=btv8&videoTVChannel=btv8&P2PChannelID=pd://cctv_p2p_hdbtv8&tai=btv8&VideoName=btv8&channelID=btv8
@@ -109,8 +83,8 @@ CETV-4,http://39.77.24.223:4002/rtp/239.253.254.116:8000
 哈哈炫动,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=xdkthd
 哈哈炫动,http://38.75.136.137:98/gslb/dsdqpub/xdkthd.m3u8?auth=testpub
 新闻综合,https://m3u8channel.yunxya.com/nmip-media/channellive/channel100028/playlist.m3u8
-都市剧场,https://satellitepull.cnr.cn/live/wxcqxwgb/playlist.m3u8
 都市剧场,http://1.192.243.163:8188/rtp/239.16.20.38:10380
+都市剧场,https://satellitepull.cnr.cn/live/wxcqxwgb/playlist.m3u8
 都市剧场,http://39.77.94.101:4002/rtp/239.253.254.98:8000
 都市剧场,http://171.8.138.124:8800/rtp/239.16.20.38:10380
 都市剧场,http://39.77.158.179:4002/rtp/239.253.254.98:8000
@@ -141,7 +115,6 @@ CETV-4,http://39.77.24.223:4002/rtp/239.253.254.116:8000
 苏州4k,https://live-auth.51kandianshi.com/szgd/csztv4k_hd.m3u8
 苏州电影娱乐,https://live-auth.51kandianshi.com/szgd/csztv4.m3u8
 赣榆新闻综合,rtmp://ganyu-tv-hls.cm.jstv.com/ganyu-tv/ganyutv
-镇江二套社会民生,http://zjtv-wshls.homecdn.com/live/2aa16.m3u8
 
 ☘️辽宁频道,#genre#
 朝阳新闻综合,http://120.76.248.139/live/bfgd/4200000282.m3u8
@@ -154,6 +127,7 @@ CETV-4,http://39.77.24.223:4002/rtp/239.253.254.116:8000
 武汉新闻,http://vapi.91kds.cc/live2/hbwhtv.m3u8?apiKey=73c963d13814ce7d0e4743c5e7d033cc&id=hbwhtv1
 
 ☘️广西频道,#genre#
+北海新闻综合,https://live.gxrb.com.cn/gx/beihai/index.m3u8
 南宁新闻综合,rtmp://tv.qntv.net/channellive/ch1?zguizd
 来宾综合,http://zb.gxlbamc.com:1935/live/lbzh.stream/playlist.m3u8
 
@@ -197,6 +171,7 @@ CETV-4,http://39.77.24.223:4002/rtp/239.253.254.116:8000
 ☘️河南频道,#genre#
 
 ☘️河北频道,#genre#
+衡山,http://live.hznet.tv:1935/live/live1/500K/tzwj_video.m3u8
 
 ☘️贵州频道,#genre#
 
@@ -212,14 +187,13 @@ CETV-4,http://39.77.24.223:4002/rtp/239.253.254.116:8000
 平凉新闻综合,http://play.kankanlive.com/live/1720583434627241.m3u8
 永昌综合,rtmp://play.kankanlive.com/live/1652755738635915
 永昌综合,https://play.kankanlive.com/live/1652755738635915.m3u8
+甘南综合,https://play.kankanlive.com/live/1711955176432990.m3u8
 白银综合,https://play.kankanlive.com/live/1720408089419110.m3u8
 秦安综合,rtmp://play.kankanlive.com/live/1680577080200944
 秦安综合,http://play.kankanlive.com/live/1683944827526991.m3u8
 西峰综合,https://play.kankanlive.com/live/1683944827526991.m3u8
 
 ☘️新疆频道,#genre#
-兵团五师双河新闻综合,http://liveout.btzx.com.cn/62ds9e/4nxdih.m3u8?fbl=
-兵团五师双河新闻综合,https://liveout.btzx.com.cn/62ds9e/4nxdih.m3u8?zxinjd
 奎屯哈萨克语,http://218.84.12.186:8002/hls/main/playlist.m3u8?zxinjd
 玛纳斯综合,http://218.84.127.245:1026/hls/main1/playlist.m3u8?zxinjd,
 可克达拉综合,rtmp://liveout.btzx.com.cn/62ds9e/4nxdih
@@ -231,6 +205,8 @@ CETV-4,http://39.77.24.223:4002/rtp/239.253.254.116:8000
 山东文旅,http://58.57.40.22:9901/tsfile/live/1023_1.m3u8
 青州综合,rtmp://sdqz.chinashadt.com:2036/live/stream:1.stream
 东营综合,rtmp://stream.hhek.cn:9936/live/xwzh_sd?shandd
+菏泽新闻综合,http://live.hznet.tv:1935/live/live1/500K/tzwj_video.m3u8?shandd
+菏泽经济生活,http://live.hznet.tv:1935/live/live2/500K/tzwj_video.m3u8?shandd
 
 ☘️山西频道,#genre#
 万荣综合,http://60.222.246.220:19433/hls1.m3u8
@@ -284,8 +260,8 @@ CETV-4,http://39.77.24.223:4002/rtp/239.253.254.116:8000
 哈尔滨资讯,http://stream.hrbtv.net/zxpd/sd/live.m3u8
 哈尔滨生活,https://stream.hrbtv.net/shpd/playlist.m3u8
 哈尔滨生活,http://stream.hrbtv.net/shpd/sd/live.m3u8?zheild
-哈尔滨娱乐,https://stream.hrbtv.net/ylpd/sd/live.m3u8
 哈尔滨娱乐,http://stream.hrbtv.net/ylpd/sd/live.m3u8?zheild#http://stream.hrbtv.net/ylpd/sd/live.m3u8#https://stream.hrbtv.net/ylpd/sd/live.m3u8
+哈尔滨娱乐,https://stream.hrbtv.net/ylpd/sd/live.m3u8
 七台河新闻综合,http://live.qthnews.org.cn:1935/live/live1/800k/tzwj_video.m3u8
 甘南县综合,rtmp://masterpull.hljtv.com/live/YbFyF4Jb
 双鸭山综合,rtmp://masterpull.hljtv.com/live/BowdCSzZ
